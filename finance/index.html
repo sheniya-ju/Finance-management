@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finance Portal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">💰 Finance Portal</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="dashboard.html">Dashboard</a></li>
+    <li><a href="emi.html">EMI Calculator</a></li>
+    <li><a href="inventory.html">Inventory</a></li>
+  </ul>
+  <!-- Hamburger -->
+  <div class="hamburger" id="hamburger">
+    ☰
+  </div>
+</nav>
+
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <h1>Manage Your Finances Smartly 💰</h1>
+    <p>Track income, calculate loans, and manage inventory—all in one place!</p>
+    <a href="#modules" class="btn">Explore Modules</a>
+  </header>
+
+  <!-- Modules Section -->
+  <section class="modules" id="modules">
+    <div class="card" onclick="location.href='dashboard.html'" style="background: linear-gradient(135deg,#1abc9c,#16a085)">
+      <i class="fas fa-wallet fa-3x"></i>
+      <h2>💰 Personal Finance</h2>
+      <p>Track income, expenses, savings, and charts.</p>
+    </div>
+    <div class="card" onclick="location.href='emi.html'" style="background: linear-gradient(135deg,#e67e22,#d35400)">
+      <i class="fas fa-calculator fa-3x"></i>
+      <h2>🏦 EMI Calculator</h2>
+      <p>Calculate monthly EMI with charts.</p>
+    </div>
+    <div class="card" onclick="location.href='inventory.html'" style="background: linear-gradient(135deg,#3498db,#2980b9)">
+      <i class="fas fa-boxes fa-3x"></i>
+      <h2>📦 Inventory</h2>
+      <p>Manage stock with alerts and charts.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Finance Portal | Built with ❤️ by Sheniya</p>
+  </footer>
+
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Finance Dashboard</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">💰 Finance Portal</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="dashboard.html">Dashboard</a></li>
+    <li><a href="emi.html">EMI Calculator</a></li>
+    <li><a href="inventory.html">Inventory</a></li>
+  </ul>
+  <!-- Hamburger -->
+  <div class="hamburger" id="hamburger">
+    ☰
+  </div>
+</nav>
+
+
+    <!-- Transaction Form -->
+    <div class="form">
+      <input type="text" id="desc" placeholder="Description">
+      <input type="number" id="amount" placeholder="Amount">
+      <select id="type">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+      <button id="addBtn"><i class="fa fa-plus"></i> Add</button>
+    </div>
+
+    <!-- Summary Cards -->
+    <div class="summary-cards">
+      <div class="card income-card">
+        <h3>Income</h3>
+        <p id="income">₹0</p>
+      </div>
+      <div class="card expense-card">
+        <h3>Expenses</h3>
+        <p id="expense">₹0</p>
+      </div>
+      <div class="card savings-card">
+        <h3>Savings</h3>
+        <p id="savings">₹0</p>
+      </div>
+    </div>
+
+    <!-- Transactions List -->
+    <h2>Transactions</h2>
+    <ul id="list"></ul>
+
+    <!-- Charts -->
+    <div class="charts">
+      <canvas id="financeChart"></canvas>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2025 Finance Portal | Built with ❤️ by Sheniya</p>
+  </footer>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventory Management</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/inventory.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+ <!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">💰 Finance Portal</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="dashboard.html">Dashboard</a></li>
+    <li><a href="emi.html">EMI Calculator</a></li>
+    <li><a href="inventory.html">Inventory</a></li>
+  </ul>
+  <!-- Hamburger -->
+  <div class="hamburger" id="hamburger">
+    ☰
+  </div>
+</nav>
+
+
+  <div class="container">
+    <h1>📦 Advanced Inventory Management</h1>
+
+    <!-- Add Product Form -->
+    <form class="form" id="productForm">
+      <input type="text" id="productName" placeholder="Product Name">
+      <input type="number" id="productQty" placeholder="Quantity">
+      <input type="number" id="productPrice" placeholder="Price (₹)">
+      <input type="text" id="productCategory" placeholder="Category (e.g. Electronics)">
+      <button type="submit" id="addProduct">Add Product</button>
+    </form>
+
+    <!-- Search & Filter -->
+    <div class="filters">
+      <input type="text" id="searchBox" placeholder="Search product...">
+      <select id="categoryFilter">
+        <option value="all">All Categories</option>
+      </select>
+    </div>
+
+    <!-- Inventory Table -->
+    <table id="inventoryTable">
+      <thead>
+        <tr>
+          <th onclick="sortTable(0)">Name ⬍</th>
+          <th onclick="sortTable(1)">Quantity ⬍</th>
+          <th onclick="sortTable(2)">Price (₹) ⬍</th>
+          <th onclick="sortTable(3)">Category ⬍</th>
+          <th>Total Value (₹)</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <!-- Chart -->
+    <canvas id="inventoryChart"></canvas>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast"></div>
+
+  <footer>
+    <p>© 2025 Finance Portal | Inventory by Sheniya</p>
+  </footer>
+
+  <script src="js/inventory.js"></script>
+</body>
+</html>

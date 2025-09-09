@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EMI Calculator</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/emi.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">💰 Finance Portal</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="dashboard.html">Dashboard</a></li>
+    <li><a href="emi.html">EMI Calculator</a></li>
+    <li><a href="inventory.html">Inventory</a></li>
+  </ul>
+  <!-- Hamburger -->
+  <div class="hamburger" id="hamburger">
+    ☰
+  </div>
+</nav>
+
+
+  <div class="container">
+    <h1>🏦 Loan EMI Calculator</h1>
+    <div class="form">
+      <input type="number" id="loan" placeholder="Loan Amount">
+      <input type="number" id="rate" placeholder="Interest Rate (%)">
+      <input type="number" id="duration" placeholder="Duration (months)">
+      <button id="calcBtn">Calculate EMI</button>
+    </div>
+
+    <div class="results">
+      <p>EMI: <span id="emi">₹0</span></p>
+      <p>Total Interest: <span id="interest">₹0</span></p>
+      <p>Total Payment: <span id="total">₹0</span></p>
+    </div>
+
+    <canvas id="emiChart"></canvas>
+  </div>
+
+  <footer>
+    <p>© 2025 Finance Portal</p>
+  </footer>
+
+  <script src="js/emi.js"></script>
+</body>
+</html>
